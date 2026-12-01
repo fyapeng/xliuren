@@ -4,7 +4,7 @@
 
 项目以“三宫轨迹分析”为核心，结合六宫象意、五行生克、事项分类、完整宫位转化规则、六神推理、动态应期、人物画像、方位场景与结构化断语，对问事过程进行多层解读。纯前端实现，无需后端，可直接部署到 GitHub Pages。
 
-🔗 **在线体验**：https://fyapeng.com/xliuren
+🔗 **在线体验**：https://xliuren.fyapeng.com
 
 ---
 
@@ -69,7 +69,7 @@
 当前项目部署在自定义域名路径：
 
 ```text
-https://fyapeng.com/xliuren
+https://xliuren.fyapeng.com
 ```
 
 本项目为静态前端项目，无需安装依赖、无需构建步骤。
